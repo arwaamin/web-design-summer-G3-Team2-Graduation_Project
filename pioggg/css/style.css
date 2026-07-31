@@ -1,0 +1,64 @@
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #222;
+}
+
+/* ---------- Hero banner ---------- */
+
+
+.hero-inner {
+  padding: 3rem 1rem;
+}
+
+/* ---------- Filter bar ---------- */
+.view-icons i {
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.sort-select {
+  width: auto;
+  border-radius: 20px;
+}
+/* 
+
+.blog-card  .card-img-top {
+  border-radius: 10px;
+  width: 100% !important;
+  height: 230px !important;
+  object-fit: cover !important;
+}
+ */
+
+
+
+.blog-card .card-title {
+  margin-top: 0.75rem;
+}
+
+/* ---------- Newsletter ---------- */
+.newsletter-section {
+  background-color: #f4efe9;
+  padding: 4rem 0;
+}
+
+.newsletter-form {
+  max-width: 380px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #111;
+  color: #fff;
+  font-size: 0.6rem;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
