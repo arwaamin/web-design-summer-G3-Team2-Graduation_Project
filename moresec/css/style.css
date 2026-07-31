@@ -1,0 +1,36 @@
+/* Product Thumbnails */
+.product-thumb {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+.product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+.product-thumb img:hover {
+    border-color: #000;
+}
+
+/* Quantity Control Styles */
+.quantity-control {
+    width: fit-content;
+    border: 1px solid #e5e5e5;
+}
+
+.quantity-control button {
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+/* Meta Labels */
+.product-meta {
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
