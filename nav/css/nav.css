@@ -1,0 +1,96 @@
+:root{
+  --ink:#1c1c1e;
+  --sub:#9a9a9f;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  margin:0;
+}
+
+.top-strip{
+  height:10px;
+  background:var(--ink);
+}
+
+.custom-navbar{
+  background:#fff;
+  padding-top:8px;
+  padding-bottom:8px;
+}
+
+/* Logo */
+.navbar-brand{
+  font-size:24px;
+  font-weight:800;
+  color:var(--ink) ;
+  letter-spacing:-.3px;
+}
+
+.navbar-brand .dot{
+  color:var(--ink);
+}
+
+.navbar-nav .nav-link{
+  color:var(--sub) ;
+  font-size:15px;
+  font-weight:500;
+  padding:8px 14px;
+  transition:color .15s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus{
+  color:var(--ink) ;
+  font-weight:700;
+}
+
+.navbar-nav .nav-link:focus,
+.navbar-nav .nav-link:focus-visible{
+  box-shadow:none;
+  outline:none;
+}
+
+.navbar-toggler{
+  border:none;
+  font-size:19px;
+  color:var(--ink);
+  padding:0;
+  box-shadow:none !important;
+}
+
+.icon-link,
+.icon-link i{
+  color:var(--ink) !important;
+  font-size:18px;
+  line-height:1;
+  text-decoration:none;
+}
+
+.cart-badge{
+  position:absolute;
+  top:-8px;
+  right:-10px;
+  background:var(--ink);
+  color:#fff;
+  font-size:11px;
+  font-weight:700;
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+
+@media (max-width: 991.98px){
+  .navbar-collapse{
+    margin-top:14px;
+  }
+
+  .navbar-nav .nav-link{
+    padding:10px 0;
+    border-bottom:1px solid var(--line);
+  }
+}
