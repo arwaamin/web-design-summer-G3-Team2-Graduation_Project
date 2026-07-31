@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews UI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/review card.css">
+</head>
+<body class="bg-light p-3 p-md-5">
+    <div class="container bg-white p-4 rounded-4 shadow-sm custom-container">
+        <div class="d-flex gap-4 border-bottom pb-2 mb-4 fs-6">
+            <span class="text-secondary pe-none">Additional Info</span>
+            <span class="text-secondary pe-none">Questions</span>
+            <span class="fw-bold text-dark border-bottom border-dark border-2 pb-2 mb-n2">Reviews</span>
+        </div>
+        <h3 class="fw-bold mb-2">Customer Reviews</h3>
+        <div class="d-flex align-items-center mb-1">
+            <div class="text-dark me-2 small">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <span class="text-muted small" id="reviewCount">0 Reviews</span>
+        </div>
+        
+        <h6 class="fw-semibold text-secondary mb-4">Tray Table</h6>
+        <form id="reviewForm" class="mb-4">
+            <div class="position-relative mt-4">
+                <div id="emojiBar" class="emoji-bar position-absolute shadow-sm bg-white rounded-pill px-3 py-1 d-flex gap-2">
+                    <span data-emoji="❤️">❤️</span>
+                    <span data-emoji="🙌">🙌</span>
+                    <span data-emoji="👍">👍</span>
+                    <span data-emoji="😊">😊</span>
+                    <span data-emoji="🤣">🤣</span>
+                    <span data-emoji="😡">😡</span>
+                </div>
+                <div class="border rounded-4 p-3 bg-white">
+                    <input type="text" id="userName" class="form-control border-0 shadow-none w-50 fw-semibold p-0 px-2 mb-2" placeholder="Your Name..." required>
+                    <textarea id="userReview" class="form-control border-0 shadow-none px-2 py-1 mb-2" rows="2" placeholder="Write your thoughts..." required></textarea>
+                    <div class="d-flex flex-column align-items-end gap-2 mt-1">
+                        <div class="star-rating d-flex gap-1" id="starInput">
+                            <i class="far fa-star star" data-value="1"></i>
+                            <i class="far fa-star star" data-value="2"></i>
+                            <i class="far fa-star star" data-value="3"></i>
+                            <i class="far fa-star star" data-value="4"></i>
+                            <i class="far fa-star star" data-value="5"></i>
+                        </div>
+                        <button type="submit" id="submitBtn" class="btn btn-dark rounded-pill px-4 py-2 fw-medium">
+                            Write Review
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+        <div id="divsContainer" class="d-flex flex-column gap-3"></div>
+    </div>
+    <script src="JS/review card.js"></script>
+</body>
+</html>

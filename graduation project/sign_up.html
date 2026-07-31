@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VisioCreate - Sign Up</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/sign_up.css">
+</head>
+<body>
+  <div class="main-container page-transition slide-in-left">
+    <div class="row g-0 w-100 h-100 flex-row-reverse">
+      <div class="col-lg-6 position-relative image-wrapper">
+        <div class="image-container">
+          <img src="images/signin.jpg" >
+          <div class="logo-overlay">
+            <h2 class="logo-text">VisioCreate</h2>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 form-wrapper">
+        <div class="form-content">
+          <div class="mb-4">
+            <h1 class="form-title">Create Account</h1>
+            <p class="form-subtitle">
+              Already have an account? <a href="sign_in.html" class="switch-page-link">Sign In</a>
+            </p>
+          </div>
+          <form id="signUpForm" novalidate>
+            <div class="mb-3">
+              <input type="text" class="form-control custom-input" id="fullName" placeholder="Full Name">
+              <div class="invalid-feedback">
+                Please enter your full name.
+              </div>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control custom-input" id="email" placeholder="Email address">
+              <div class="invalid-feedback">
+                Please enter a valid email address.
+              </div>
+            </div>
+            <div class="mb-3 position-relative">
+              <div class="input-group">
+                <input type="password" class="form-control custom-input border-end-0" id="password" placeholder="Password">
+                <span class="input-group-text bg-transparent custom-input border-start-0" id="togglePassword">
+                  <i class="far fa-eye" id="eyeIcon"></i>
+                </span>
+              </div>
+              <div class="invalid-feedback">
+                Password must be at least 6 characters long.
+              </div>
+            </div>
+            <div class="mb-4 position-relative">
+              <input type="password" class="form-control custom-input" id="confirmPassword" placeholder="Confirm Password">
+              <div class="invalid-feedback">
+                Passwords do not match!
+              </div>
+            </div>
+            <div class="mb-4 options-row">
+              <div class="form-check p-0 d-flex align-items-center gap-2">
+                <input class="form-check-input ms-0" type="checkbox" id="termsCheck">
+                <label class="form-check-label text-secondary" for="termsCheck">
+                  I agree to the <a href="#" class="text-dark fw-bold text-decoration-none">Terms & Conditions</a>
+                </label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-custom-primary w-100">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="JS/sign_up.js"></script>
+</body>
+</html>
