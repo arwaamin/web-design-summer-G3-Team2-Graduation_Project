@@ -1,0 +1,689 @@
+/* ==================== 1. Variables & Base ==================== */
+:root {
+  --ink: #111111;
+  --muted: #6b6b6b;
+  --line: #e5e5e5;
+  --panel: #f4f4f5;
+  --field-border: #d9d9dc;
+  --sub: #9a9a9f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, 
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ==================== 2. Navbar & Top Strip ==================== */
+.top-strip {
+  height: 10px;
+  background: var(--ink);
+}
+
+.custom-navbar {
+  background: #fff;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.3px;
+}
+
+.navbar-brand .dot {
+  color: var(--ink);
+}
+
+.navbar-nav {
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  color: var(--sub);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 16px !important;
+  transition: color .15s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.navbar-toggler {
+  border: none;
+  font-size: 19px;
+  color: var(--ink);
+  padding: 0;
+  box-shadow: none !important;
+}
+
+.icon-link,
+.icon-link i {
+  color: var(--ink) !important;
+  font-size: 18px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ==================== 3. Page Layout & Content ==================== */
+.page-wrap {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+  flex: 1;
+}
+
+h1.page-title {
+  font-weight: 500;
+  font-size: 2.75rem;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+
+/* ==================== 4. Sidebar ==================== */
+.sidebar { 
+  background: var(--panel); 
+  border-radius: 10px; 
+  padding: 32px 28px; 
+}
+
+.avatar-wrap { 
+  position: relative; 
+  width: 80px; 
+  height: 80px; 
+  margin: 0 auto 18px; 
+}
+
+.avatar-wrap img { 
+  width: 80px; 
+  height: 80px; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  display: block; 
+}
+
+.avatar-edit { 
+  position: absolute; 
+  bottom: 0; 
+  right: 0; 
+  width: 26px; 
+  height: 26px; 
+  background: #111; 
+  color: #fff; 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-size: 11px; 
+  border: 2px solid #fff; 
+  cursor: pointer; 
+}
+
+.user-name { 
+  text-align: center; 
+  font-weight: 700; 
+  font-size: 1.05rem; 
+  margin-bottom: 26px; 
+}
+
+.side-nav { 
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+}
+
+.side-nav li { 
+  margin-bottom: 16px; 
+}
+
+.side-nav a { 
+  text-decoration: none; 
+  color: var(--muted); 
+  font-size: .95rem; 
+  display: block; 
+  padding-bottom: 6px; 
+}
+
+.side-nav li.active a { 
+  color: var(--ink); 
+  font-weight: 600; 
+  border-bottom: 2px solid var(--ink); 
+}
+
+.side-nav a:hover { 
+  color: var(--ink); 
+}
+
+
+/* ==================== 5. Forms & Sections ==================== */
+.section-title { 
+  font-weight: 700; 
+  font-size: 1.15rem; 
+  margin-bottom: 24px; 
+}
+
+label.field-label { 
+  font-size: .72rem; 
+  font-weight: 700; 
+  letter-spacing: .03em; 
+  text-transform: uppercase; 
+  color: #222; 
+  margin-bottom: 6px; 
+  display: block; 
+}
+
+label.field-label .req { 
+  color: #c0392b; 
+}
+
+.field-hint { 
+  font-size: .78rem; 
+  font-style: italic; 
+  color: var(--muted); 
+  margin-top: 6px; 
+}
+
+.form-control { 
+  border: 1px solid var(--field-border); 
+  border-radius: 8px; 
+  padding: 10px 14px; 
+  font-size: .95rem; 
+}
+
+.form-control::placeholder { 
+  color: #9a9a9a; 
+}
+
+.form-control:focus { 
+  box-shadow: 0 0 0 3px rgba(17,17,17,.08); 
+  border-color: #b5b5b5; 
+}
+
+.mb-field { 
+  margin-bottom: 22px; 
+}
+
+.divider { 
+  border-top: 1px solid var(--line); 
+  margin: 36px 0 28px; 
+}
+
+.btn-save { 
+  background: #111; 
+  color: #fff; 
+  border-radius: 8px; 
+  padding: 10px 26px; 
+  font-size: .95rem; 
+  font-weight: 500; 
+  border: none; 
+}
+
+.btn-save:hover { 
+  background: #2a2a2a; 
+  color: #fff; 
+}
+
+
+/* ==================== 6. Tables & Cards ==================== */
+.address-card { 
+  border: 1px solid var(--line); 
+  border-radius: 10px; 
+  padding: 18px 20px; 
+  height: 100%; 
+}
+
+.address-card-head { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin-bottom: 10px; 
+}
+
+.address-card-title { 
+  font-weight: 700; 
+  font-size: .95rem; 
+}
+
+.address-edit { 
+  font-size: .85rem; 
+  color: var(--ink); 
+  text-decoration: none; 
+}
+
+.address-edit:hover { 
+  text-decoration: underline; 
+}
+
+.address-card-body p { 
+  font-size: .88rem; 
+  color: #444; 
+  margin-bottom: 4px; 
+}
+
+.address-card-body p:last-child { 
+  margin-bottom: 0; 
+}
+
+.orders-table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+
+.orders-table thead th { 
+  text-align: left; 
+  font-size: .72rem; 
+  font-weight: 700; 
+  letter-spacing: .03em; 
+  text-transform: uppercase; 
+  color: var(--muted); 
+  padding-bottom: 12px; 
+  border-bottom: 1px solid var(--line); 
+}
+
+.orders-table tbody td { 
+  padding: 16px 0; 
+  font-size: .9rem; 
+  border-bottom: 1px solid var(--line); 
+  color: #222; 
+}
+
+.orders-table tbody tr:last-child td { 
+  border-bottom: none; 
+}
+
+.order-status { 
+  color: #1a7f37; 
+  font-weight: 500; 
+}
+
+.wishlist-table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+
+.wishlist-table thead th { 
+  text-align: left; 
+  font-size: .72rem; 
+  font-weight: 700; 
+  letter-spacing: .03em; 
+  text-transform: uppercase; 
+  color: var(--muted); 
+  padding-bottom: 12px; 
+  border-bottom: 1px solid var(--line); 
+}
+
+.wishlist-table tbody td { 
+  padding: 16px 8px 16px 0; 
+  border-bottom: 1px solid var(--line); 
+  vertical-align: middle; 
+}
+
+.wishlist-table tbody tr:last-child td { 
+  border-bottom: none; 
+}
+
+.wishlist-remove-cell { 
+  width: 32px; 
+}
+
+.wishlist-remove { 
+  background: none; 
+  border: none; 
+  color: #999; 
+  font-size: 1rem; 
+  cursor: pointer; 
+  padding: 4px; 
+}
+
+.wishlist-remove:hover { 
+  color: #c0392b; 
+}
+
+.wishlist-product { 
+  display: flex; 
+  align-items: center; 
+  gap: 14px; 
+}
+
+.wishlist-thumb { 
+  width: 56px; 
+  height: 56px; 
+  border-radius: 8px; 
+  background: var(--panel); 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  color: #b5b5b5; 
+  font-size: 1.2rem; 
+  flex-shrink: 0; 
+  overflow: hidden; 
+}
+
+.wishlist-thumb img { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+}
+
+.wishlist-name { 
+  font-weight: 700; 
+  font-size: .9rem; 
+}
+
+.wishlist-color { 
+  font-size: .8rem; 
+  color: var(--muted); 
+}
+
+.btn-add-cart { 
+  background: #111; 
+  color: #fff; 
+  border: none; 
+  border-radius: 8px; 
+  padding: 8px 18px; 
+  font-size: .85rem; 
+  font-weight: 500; 
+}
+
+.btn-add-cart:hover { 
+  background: #2a2a2a; 
+}
+
+.btn-add-cart:disabled { 
+  background: #6b6b6b; 
+  cursor: default; 
+}
+
+
+/* ==================== 7. Footer ==================== */
+.custom-footer { 
+  background-color: #121212; 
+  width: 100%; 
+}
+
+.brand-title { 
+  font-size: 24px; 
+  color: #fff; 
+}
+
+.custom-footer .divider { 
+  width: 1px; 
+  height: 20px; 
+  background-color: #444; 
+}
+
+.store-text { 
+  font-size: 14px; 
+}
+
+.footer-link { 
+  color: #ccc; 
+  text-decoration: none; 
+  font-size: 14px; 
+  transition: color 0.3s ease; 
+}
+
+.footer-link:hover { 
+  color: #fff; 
+}
+
+.footer-divider { 
+  border-color: #2b2b2b !important; 
+  opacity: 1; 
+}
+
+.policy-link { 
+  color: #fff; 
+  text-decoration: none; 
+  font-size: 14px; 
+  font-weight: 500; 
+}
+
+.policy-link:hover { 
+  color: #ccc; 
+}
+
+.social-link { 
+  color: #fff; 
+  font-size: 18px; 
+  text-decoration: none; 
+  transition: opacity 0.3s; 
+}
+
+.social-link:hover { 
+  opacity: 0.8; 
+}
+
+.copyright-text { 
+  font-size: 13px; 
+}
+
+
+/* ==================== 8. Responsive Media Queries ==================== */
+@media (min-width: 768px) {
+  .col-md-8 { 
+    padding-left: 40px; 
+  }
+}
+
+@media (max-width: 991.98px) {
+  .brand-title { 
+    font-size: 22px; 
+  }
+  
+  .mobile-nav-center { 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 15px; 
+    margin-top: 15px; 
+  }
+  
+  .navbar-collapse { 
+    margin-top: 14px; 
+  }
+  
+  .navbar-nav .nav-link { 
+    padding: 10px 0 !important; 
+    border-bottom: 1px solid var(--line); 
+  }
+}
+
+@media (max-width: 767.98px) {
+  .page-wrap { 
+    width: 100%; 
+    padding: 24px 16px 40px; 
+  }
+  
+  h1.page-title { 
+    font-size: 2rem; 
+    margin-bottom: 24px; 
+    text-align: center; 
+  }
+  
+  .sidebar { 
+    padding: 20px; 
+    margin-bottom: 24px; 
+  }
+  
+  .avatar-wrap { 
+    width: 70px; 
+    height: 70px; 
+  }
+  
+  .avatar-wrap img { 
+    width: 70px; 
+    height: 70px; 
+  }
+  
+  .user-name { 
+    font-size: 1rem; 
+    margin-bottom: 16px; 
+  }
+  
+  #mobileMenu { 
+    margin-top: 10px; 
+    border-radius: 8px; 
+  }
+  
+  .section-title { 
+    font-size: 1rem; 
+    margin-bottom: 18px; 
+  }
+  
+  .mb-field { 
+    margin-bottom: 18px; 
+  }
+  
+  .field-label { 
+    font-size: .7rem; 
+  }
+  
+  .field-hint { 
+    font-size: .75rem; 
+  }
+  
+  .form-control { 
+    padding: 10px 12px; 
+    font-size: .9rem; 
+  }
+  
+  .divider { 
+    margin: 24px 0; 
+  }
+  
+  .btn-save { 
+    width: 100%; 
+    padding: 12px; 
+  }
+
+  /* Tables Mobile View */
+  .orders-table thead, 
+  .wishlist-table thead { 
+    display: none; 
+  }
+  
+  .mobile-order td { 
+    padding: 0; 
+    border: none; 
+  }
+  
+  .order-item { 
+    padding: 18px 0; 
+    border-bottom: 1px solid #ddd; 
+  }
+  
+  .order-item div { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 10px; 
+  }
+  
+  .order-item div:last-child { 
+    margin-bottom: 0; 
+  }
+  
+  .order-item span { 
+    color: #888; 
+    font-size: .9rem; 
+  }
+  
+  .order-item strong { 
+    font-weight: 500; 
+  }
+
+  .wishlist-table, 
+  .wishlist-table tbody, 
+  .wishlist-table tr, 
+  .wishlist-table td { 
+    display: block; 
+    width: 100%; 
+  }
+  
+  .wishlist-table tbody tr { 
+    border-bottom: 1px solid #ddd; 
+    padding: 12px 0; 
+    margin-bottom: 0; 
+  }
+  
+  .wishlist-table tbody td { 
+    border: none; 
+    padding: 3px 0; 
+  }
+  
+  .wishlist-product { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+  }
+  
+  .wishlist-thumb { 
+    width: 50px; 
+    height: 50px; 
+    flex-shrink: 0; 
+  }
+  
+  .wishlist-remove-cell { 
+    width: auto; 
+    margin-bottom: 4px; 
+  }
+  
+  .wishlist-name, 
+  .wishlist-color { 
+    margin-bottom: 2px; 
+  }
+  
+  .wishlist-table tbody td:nth-child(3) { 
+    margin-top: 2px; 
+    font-weight: 600; 
+  }
+  
+  .wishlist-table tbody td:last-child { 
+    margin-top: 8px; 
+  }
+  
+  .btn-add-cart { 
+    width: 100%; 
+    padding: 8px; 
+  }
+}

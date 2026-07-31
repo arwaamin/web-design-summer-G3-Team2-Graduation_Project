@@ -1,0 +1,42 @@
+<div class="sidebar">
+  <div class="avatar-wrap">
+    <img id="avatarImg" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&crop=faces" alt="Sofia Havertz">
+    <div class="avatar-edit" id="avatarEditBtn" title="Change photo">
+      <i class="fa-solid fa-camera"></i>
+    </div>
+    <input type="file" id="avatarInput" accept="image/*" hidden>
+  </div>
+  <div class="user-name" id="userNameDisplay">Sofia Havertz</div>
+
+ <div class="d-none d-md-block">
+    <ul class="side-nav">
+        <li data-page="index.html"><a href="index.html">Account</a></li>
+        <li data-page="address.html"><a href="address.html">Address</a></li>
+        <li data-page="orders.html"><a href="orders.html">Orders</a></li>
+        <li data-page="wishlist.html"><a href="wishlist.html">Wishlist</a></li>
+        <li data-page="logout"><a href="#" id="logoutLink">Log Out</a></li>
+    </ul>
+</div>
+<div class="d-block d-md-none">
+    <select class="form-select" id="mobileMenu">
+        <option value="index.html">Account</option>
+        <option value="address.html">Address</option>
+        <option value="orders.html">Orders</option>
+        <option value="wishlist.html">Wishlist</option>
+        <option value="logout">Log Out</option>
+    </select>
+</div>
+</div>
+
+<!-- Log Out Confirm Modal -->
+<div class="modal fade" id="logoutModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body text-center py-4">
+        <p class="mb-4">Are you sure you want to log out?</p>
+        <button type="button" class="btn btn-outline-secondary me-2" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-save" id="confirmLogoutBtn">Log Out</button>
+      </div>
+    </div>
+  </div>
+</div>
