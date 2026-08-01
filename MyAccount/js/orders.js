@@ -1,22 +1,3 @@
-/* ============================================================
-   orders.js
-   بيتحمل في orders.html بس
-
-   ------------------------------------------------------------
-   بيانات الأوردرات — MOCK DATA مؤقتة
-   دي بيانات مخترعة منك إنتِ، بنفس شكل الأعمدة اللي هتيجي بيها
-   الأوردرات الحقيقية بعد ما يخلص فلو الـ Checkout (Cart →
-   Checkout → Complete) والـ Backend.
-
-   لما يبقى فيه API حقيقي، هتبدلي getOrdersData() تحت دي بحاجة زي:
-     async function getOrdersData(){
-       const res = await fetch('https://your-api.com/orders');
-       return await res.json();
-     }
-   المهم إن كل عنصر يفضل فيه نفس الحقول (id, date, status, price)
-   عشان renderOrdersTable() تشتغل من غير ما تتعدل.
-   ============================================================ */
-
 let ordersData = [
   { id: '#3456_768', date: 'October 17, 2023', status: 'Delivered', price: '$1234.00' },
   { id: '#3456_980', date: 'October 11, 2023', status: 'Delivered', price: '$345.00' },
@@ -75,5 +56,4 @@ function renderOrdersTable() {
 }
 
 window.addEventListener("resize", renderOrdersTable);
-document.addEventListener("DOMContentLoaded", renderOrdersTable);
 document.addEventListener('DOMContentLoaded', renderOrdersTable);

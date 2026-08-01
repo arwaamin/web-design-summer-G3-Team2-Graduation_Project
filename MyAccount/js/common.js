@@ -11,14 +11,14 @@ async function loadSidebar() {
     const html = await res.text();
     container.innerHTML = html;
   } catch (err) {
-    console.error('تعذر تحميل الـ Sidebar. تأكدي إنك بتشغلي المشروع عن طريق Live Server.', err);
+    console.error("Failed to load the sidebar. Make sure you are running the project using Live Server.", err);
     return;
   }
 
   highlightActiveLink();
   setupAvatarUpload();
   setupLogout();
-  setupMobileMenu();   // <-- ضيفي السطر ده
+  setupMobileMenu();   
 }
 
 function setupLogout() {

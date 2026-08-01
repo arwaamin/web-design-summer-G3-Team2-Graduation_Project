@@ -69,7 +69,7 @@ function renderWishlistTable(){
     </tr>
   `).join('');
 
-  // زرار الحذف (X)
+  // (X)
   tbody.querySelectorAll('.wishlist-remove').forEach(btn => {
     btn.addEventListener('click', function(){
       const id = Number(this.dataset.id);
@@ -78,7 +78,7 @@ function renderWishlistTable(){
     });
   });
 
-  // زرار Add to cart (مؤقتاً بس بيأكد الإضافة؛ هيتربط بصفحة الكارت الحقيقية بعدين)
+  // Add to cart 
   tbody.querySelectorAll('.btn-add-cart').forEach(btn => {
     btn.addEventListener('click', function(){
       const id = Number(this.dataset.id);
